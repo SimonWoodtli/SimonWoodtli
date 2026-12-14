@@ -106,9 +106,9 @@ Seeking a profile page that creates content automatically?
 <details>
   <summary><b>🔨 My recent pull requests</b></summary>
 
-* [Bump sigstore/cosign-installer from 4.1.0 to 4.1.2](https://github.com/SimonWoodtli/silverblu/pull/1) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (5 months ago)
-* [Bump actions/checkout from 6.0.2 to 7.0.0](https://github.com/SimonWoodtli/silverblu/pull/4) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (5 months ago)
-* [Bump docker/login-action from 4.1.0 to 4.2.0](https://github.com/SimonWoodtli/silverblu/pull/2) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (5 months ago)
+* [Bump sigstore/cosign-installer from 4.1.0 to 4.1.2](https://github.com/SimonWoodtli/silverblu/pull/1) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (6 months ago)
+* [Bump actions/checkout from 6.0.2 to 7.0.0](https://github.com/SimonWoodtli/silverblu/pull/4) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (6 months ago)
+* [Bump docker/login-action from 4.1.0 to 4.2.0](https://github.com/SimonWoodtli/silverblu/pull/2) on [SimonWoodtli/silverblu](https://github.com/SimonWoodtli/silverblu) (6 months ago)
 * [feat: add wireguard-generate-keys script](https://github.com/SimonWoodtli/dotfiles-old/pull/14) on [SimonWoodtli/dotfiles-old](https://github.com/SimonWoodtli/dotfiles-old) (51 months ago)
 * [feat: add video-to-gif script](https://github.com/SimonWoodtli/dotfiles-old/pull/13) on [SimonWoodtli/dotfiles-old](https://github.com/SimonWoodtli/dotfiles-old) (51 months ago)
 
@@ -116,7 +116,7 @@ Seeking a profile page that creates content automatically?
 <details open="">
   <summary><b>📝 My recent zet notes</b></summary>
 
-* [SimonWoodtli/zet](https://github.com/SimonWoodtli/zet/tree/c9f92321f68a16305da4b7b76ebf3a7659ac407c/20250606235935) - Libreboot Thinkpad T480S (18 months ago)
+* [SimonWoodtli/zet](https://github.com/SimonWoodtli/zet/tree/c9f92321f68a16305da4b7b76ebf3a7659ac407c/20250606235935) - Libreboot Thinkpad T480S (19 months ago)
 * [SimonWoodtli/zet](https://github.com/SimonWoodtli/zet/tree/ac115f53d4077440cf081cf366f729ec2baeb315/20250505201544) - Proxmox: Create LXC Templates and or simply change Container/VM ID (20 months ago)
 * [SimonWoodtli/zet](https://github.com/SimonWoodtli/zet/tree/5febb2f934d1381a1ccbad69d428be2dd442e5df/20250504201808) - Install and Setup TrueNAS via Proxmox VM (20 months ago)
 * [SimonWoodtli/zet](https://github.com/SimonWoodtli/zet/tree/3766fb1227f78a0ee6fd768fe5667bc04ae6866a/20250504133640) - ZFS: Raids explained (20 months ago)
